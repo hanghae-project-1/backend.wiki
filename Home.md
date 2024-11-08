@@ -1,1 +1,2 @@
 - [UseCase](https://github.com/hanghae-project-1/backend/wiki/Use-Case)
+- [SequenceDiagram](https://github.com/hanghae-project-1/backend/wiki/SequenceDiagram)
