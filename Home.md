@@ -1,2 +1,3 @@
 - [UseCase](https://github.com/hanghae-project-1/backend/wiki/Use-Case)
 - [SequenceDiagram](https://github.com/hanghae-project-1/backend/wiki/SequenceDiagram)
+- [Commit Convention](https://github.com/hanghae-project-1/backend/wiki/Git-Commit-Convention)
